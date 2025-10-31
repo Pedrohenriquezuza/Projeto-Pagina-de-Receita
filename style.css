@@ -1,0 +1,14 @@
+body {
+  background-image: url(assets/bg-image.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+div#page {
+  box-sizing: border-box;
+  background-color: #f0e8c2;
+  padding: 24px;
+  width: 800px;
+  border-radius: 24px;
+  margin: 48px auto;
+}
